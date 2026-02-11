@@ -24,7 +24,7 @@ function PhotoGallery() {
 
   return (
     <div>
-      <h1>Galeria zdjęć</h1>
+     
 
       <button onClick={fetchPhotos}>Odśwież</button>
 

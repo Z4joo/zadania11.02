@@ -26,7 +26,7 @@ function ProductPrice() {
     <div>
       <h1>
         {exchangeRate
-          ? `Aktualny kurs USD: ${exchangeRate} PLN`
+          ? ` ${exchangeRate}`
           : "Ładowanie kursu..."}
       </h1>
     </div>
